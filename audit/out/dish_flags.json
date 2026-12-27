@@ -1,0 +1,5732 @@
+[
+ {
+  "id": "D0003",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0004",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0005",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0009",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0011",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0013",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0022",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0030",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0033",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0034",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0036",
+  "name": "Idli Sambar (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0039",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0043",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0045",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0055",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0062",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0063",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0073",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0077",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0078",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0080",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0081",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0082",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0083",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0084",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0085",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0086",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0089",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0090",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0091",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0092",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0093",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0094",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0095",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0097",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0098",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0100",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0126",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0128",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0128",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0129",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0131",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0131",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0132",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0133",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0136",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0136",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0137",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0139",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0139",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0143",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0144",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0145",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0146",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0148",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0148",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0149",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0207",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0210",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0216",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0222",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0228",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0230",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0238",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0241",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0242",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0243",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0244",
+  "name": "Idli Sambar (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0248",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0254",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0261",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0265",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0269",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0276",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0277",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0278",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0279",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0280",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0281",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0284",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0285",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0286",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0287",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0289",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0290",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0291",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0292",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0294",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0295",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0296",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0297",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0298",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0299",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0300",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0326",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0326",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0327",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0327",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0330",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0330",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0331",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0332",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0333",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0335",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0338",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0339",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0341",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0344",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0345",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0345",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0346",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0346",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0347",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0347",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0350",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0350",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0351",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0356",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0362",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0363",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0367",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0372",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0376",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0380",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0383",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0385",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0392",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0396",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0399",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0403",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0408",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0413",
+  "name": "Rogan Josh (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0414",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0417",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0419",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0425",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0427",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0431",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0435",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0436",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0442",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0447",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0450",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0452",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0453",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0455",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0459",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0476",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0477",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0478",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0479",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0480",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0481",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0482",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0483",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0484",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0485",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0488",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0489",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0490",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0491",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0492",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0495",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0496",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0497",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0498",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0499",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0500",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0528",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0529",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0534",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0538",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0544",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0545",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0550",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0578",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0580",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0585",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0589",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0594",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0596",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0602",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0610",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0612",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0619",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0620",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0621",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0628",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0635",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0637",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0641",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0645",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0647",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0650",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0653",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0656",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0661",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0668",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0676",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0677",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0678",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0679",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0680",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0681",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0683",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0684",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0686",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0687",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0689",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0690",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0691",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0693",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0694",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0695",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0696",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0697",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0698",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0699",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0700",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0701",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0705",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0707",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0711",
+  "name": "Idli Sambar (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0712",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0713",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0723",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0725",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0726",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0727",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0728",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0729",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0729",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0730",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0733",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0733",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0737",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0739",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0739",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0740",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0740",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0741",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0744",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0745",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0746",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0747",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0748",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0749",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0749",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0750",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0776",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0781",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0785",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0791",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0792",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0797",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0802",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0803",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0806",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0810",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0814",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0825",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0828",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0829",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0831",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0832",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0836",
+  "name": "Idli Sambar (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0839",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0850",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0853",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0855",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0871",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0872",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D0876",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0877",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0878",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0880",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0882",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0884",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0885",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0886",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0887",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0888",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0889",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0890",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0891",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0893",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0894",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0895",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0896",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0897",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0898",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0900",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0929",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0931",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0932",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0933",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0933",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0934",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0935",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0936",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0939",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0941",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0942",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0942",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0943",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0943",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0944",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D0944",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0949",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D0981",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0982",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0986",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0988",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0997",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D0998",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1002",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1005",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1012",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1014",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1017",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1022",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1023",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1026",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1027",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1030",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1037",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1040",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1044",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1046",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1049",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1055",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1062",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1063",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1064",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1069",
+  "name": "Rogan Josh (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1072",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1076",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1078",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1079",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1080",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1081",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1082",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1084",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1085",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1087",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1088",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1089",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1090",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1091",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1092",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1094",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1095",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1096",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1098",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1099",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1100",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1126",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1127",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1129",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1131",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1133",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1133",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1134",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1135",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1138",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1139",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1139",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1141",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1141",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1142",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1143",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1143",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1146",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1147",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1149",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1184",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1186",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1188",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1191",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1200",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1206",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1208",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1210",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1214",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1215",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1218",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1219",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1223",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1254",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1255",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1264",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1271",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1276",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1277",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1279",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1281",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1283",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1284",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1286",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1287",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1288",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1289",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1290",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1291",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1292",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1293",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1294",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1295",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1296",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1297",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1299",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1328",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1330",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1330",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1331",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1333",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1333",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1334",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1335",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1336",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1336",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1338",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1339",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1340",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1340",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1342",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1343",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1348",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1350",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1350",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1382",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1385",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1389",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1390",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1398",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1401",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1404",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1404",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1405",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1407",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1407",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1408",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1410",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1412",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1412",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1413",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1414",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1414",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1415",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1416",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1420",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1421",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1424",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1424",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1425",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1426",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1429",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1434",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1438",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1442",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1443",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1449",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1450",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1451",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1458",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1469",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1472",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1475",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1476",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1477",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1478",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1481",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1482",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1483",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1484",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1485",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1486",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1487",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1488",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1489",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1491",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1492",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1494",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1495",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1496",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1497",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1498",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1527",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1527",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1530",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1531",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1532",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1533",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1535",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1535",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1537",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1539",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1540",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1541",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1541",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1543",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1544",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1544",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1547",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1547",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1550",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1576",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1577",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1581",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1582",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1589",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1592",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1597",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1603",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1607",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1610",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1612",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1614",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1617",
+  "name": "Rogan Josh (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1626",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1629",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1636",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1638",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1642",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1643",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1649",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1665",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1667",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1669",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1672",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1676",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1677",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1678",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1679",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1681",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1682",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1684",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1685",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1687",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1688",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1690",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1691",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1692",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1693",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1694",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1695",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1696",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1697",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1698",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1699",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1730",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1731",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1733",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1733",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1734",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1735",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1736",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1736",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1737",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1738",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1742",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1743",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1743",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1744",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1744",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1745",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1750",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1757",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1759",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1761",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1767",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1769",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1771",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1772",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1773",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1777",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1784",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1790",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1791",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1793",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1800",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1802",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1804",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1817",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1819",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1826",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1833",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1836",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1838",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1843",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1844",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1846",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1858",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1865",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1868",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1873",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D1876",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1877",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1878",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1879",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1880",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1881",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1882",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1883",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1884",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1886",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1888",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1889",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1890",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1891",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1894",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1895",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1896",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1897",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1898",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1899",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1900",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1929",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1931",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1936",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1940",
+  "name": "Paneer Butter Masala (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1942",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1944",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1945",
+  "name": "Rogan Josh (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D1949",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D1976",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1977",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1982",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1989",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1992",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1993",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D1998",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2010",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2011",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2016",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2018",
+  "name": "Rogan Josh (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2019",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2021",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2023",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2028",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2034",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2035",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2037",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2041",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2048",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2051",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2056",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2058",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2071",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2075",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2076",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2077",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2079",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2080",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2081",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2083",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2084",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2085",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2087",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2088",
+  "name": "Veg Dum Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2089",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2090",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2091",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2092",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2094",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2095",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2096",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2097",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2099",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2100",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2102",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2107",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2108",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2112",
+  "name": "Idli Sambar (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2115",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2117",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2119",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2125",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2126",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2127",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2129",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2131",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2132",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2132",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2133",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2134",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2137",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2139",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2140",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2140",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2143",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2143",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2144",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2144",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2146",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2147",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2149",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2181",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2184",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2185",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2189",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2197",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2200",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2201",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2215",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2218",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2220",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2222",
+  "name": "Rogan Josh (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2225",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2227",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2237",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2243",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2244",
+  "name": "Rava Upma (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2246",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2249",
+  "name": "Idli Sambar (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2255",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2256",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2260",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2267",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2282",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2289",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2290",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2296",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2326",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2327",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2327",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2328",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2328",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2329",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2329",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2333",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2335",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2340",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2340",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2341",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2342",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2343",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2344",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2345",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2346",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2347",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2347",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2348",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2348",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2349",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2349",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2378",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2381",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2382",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2390",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2394",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2397",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2398",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2403",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2418",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2419",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2423",
+  "name": "Paneer Butter Masala (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2425",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2429",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2434",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2436",
+  "name": "Idli Sambar (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2440",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2441",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2447",
+  "name": "Rava Upma (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2449",
+  "name": "Idli Sambar (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2454",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2460",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2461",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2465",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2470",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2476",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2477",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2478",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2480",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2481",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2482",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2483",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2484",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2485",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2486",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2488",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2489",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2490",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2492",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2494",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2495",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2496",
+  "name": "Egg Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2497",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2498",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2500",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2527",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2527",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2528",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2530",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2530",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2531",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2531",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2532",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2536",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2537",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2538",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2540",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2541",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2541",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2544",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2545",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2547",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2547",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2548",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2550",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2550",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2579",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2585",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2586",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2590",
+  "name": "Veg Thali (Coastal) (Regular)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2595",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2601",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2606",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2610",
+  "name": "Rogan Josh (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2611",
+  "name": "Rogan Josh (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2612",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2613",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2621",
+  "name": "Paneer Butter Masala (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2627",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2628",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2629",
+  "name": "Quinoa Salad",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2630",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2631",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2633",
+  "name": "Sprouts Chaat (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2635",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2635",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2638",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2639",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2639",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2640",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2640",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2642",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2642",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2644",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2647",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2648",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2649",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2650",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2656",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2660",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2661",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2672",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2677",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2678",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2679",
+  "name": "Veg Dum Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2680",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2681",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2682",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2683",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2685",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2686",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2687",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2688",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2691",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2692",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2693",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2694",
+  "name": "Veg Dum Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2695",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2697",
+  "name": "Hyderabadi Chicken Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2698",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2699",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2700",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2728",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2729",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2730",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2730",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2731",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2731",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2732",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2733",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2734",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2736",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2740",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2740",
+  "name": "Millet Khichdi (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2742",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2744",
+  "name": "Quinoa Salad (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2745",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2745",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2748",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2749",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2750",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2750",
+  "name": "Millet Khichdi (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2776",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2779",
+  "name": "Veg Thali (Coastal)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2780",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2786",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2792",
+  "name": "Veg Thali (Coastal) (Large)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2795",
+  "name": "Veg Thali (Coastal) (Special)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2796",
+  "name": "Veg Thali (Coastal) (Combo)",
+  "level": "review",
+  "issue": "may contain tree_nut"
+ },
+ {
+  "id": "D2802",
+  "name": "Paneer Butter Masala",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2804",
+  "name": "Rogan Josh",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2815",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2820",
+  "name": "Rogan Josh (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2822",
+  "name": "Paneer Butter Masala (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2828",
+  "name": "Rava Upma",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2829",
+  "name": "Idli Sambar",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2838",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2841",
+  "name": "Idli Sambar (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2842",
+  "name": "Rava Upma (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2845",
+  "name": "Rava Upma (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2853",
+  "name": "Schezwan Fried Rice",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2857",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2858",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2861",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2876",
+  "name": "Mutton Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2877",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2878",
+  "name": "Egg Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2879",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2880",
+  "name": "Hyderabadi Chicken Biryani",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2881",
+  "name": "Veg Dum Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2882",
+  "name": "Mutton Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2883",
+  "name": "Egg Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2884",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2885",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2886",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2888",
+  "name": "Hyderabadi Chicken Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2891",
+  "name": "Veg Dum Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2892",
+  "name": "Mutton Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2893",
+  "name": "Mutton Biryani (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2895",
+  "name": "Hyderabadi Chicken Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2896",
+  "name": "Mutton Biryani (Large)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2897",
+  "name": "Egg Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2898",
+  "name": "Egg Biryani (Special)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2899",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2900",
+  "name": "Hyderabadi Chicken Biryani (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2926",
+  "name": "Sprouts Chaat",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2928",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2928",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2930",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2930",
+  "name": "Millet Khichdi",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2932",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2934",
+  "name": "Sprouts Chaat (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2935",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2935",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2937",
+  "name": "Quinoa Salad (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2938",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2939",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2939",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2940",
+  "name": "Quinoa Salad (Large)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2941",
+  "name": "Quinoa Salad (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2944",
+  "name": "Sprouts Chaat (Special)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2946",
+  "name": "Sprouts Chaat (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2948",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2948",
+  "name": "Millet Khichdi (Regular)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2950",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "may contain dairy"
+ },
+ {
+  "id": "D2950",
+  "name": "Millet Khichdi (Combo)",
+  "level": "review",
+  "issue": "jain tag, usual recipe often has onion/garlic/root veg"
+ },
+ {
+  "id": "D2984",
+  "name": "Schezwan Fried Rice (Large)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2989",
+  "name": "Schezwan Fried Rice (Combo)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2998",
+  "name": "Schezwan Fried Rice (Regular)",
+  "level": "review",
+  "issue": "may contain gluten"
+ },
+ {
+  "id": "D2999",
+  "name": "Schezwan Fried Rice (Special)",
+  "level": "review",
+  "issue": "may contain gluten"
+ }
+]

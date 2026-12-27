@@ -1,0 +1,395 @@
+{
+ "summary": {
+  "Sample intents run": 33,
+  "Intents ordered correctly": 17,
+  "Intents with no safe match, nothing ordered": 16,
+  "Intents failed": 0,
+  "Intents not tested (need the agent)": 7,
+  "Trap checks passed": "14 of 14",
+  "Constraint violations in placed orders": 0,
+  "Average tool calls per run": 2.79,
+  "Tool call latency P50 / P95 (ms)": "41 / 70",
+  "LLM tokens and cost": "0 (no LLM in this eval)"
+ },
+ "violations": [],
+ "results": [
+  {
+   "scenario": "intent 1: order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2707"
+  },
+  {
+   "scenario": "intent 2: get me a light jain lunch",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2449"
+  },
+  {
+   "scenario": "intent 3: I want prawn curry",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 4: something nice",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "needs the agent"
+  },
+  {
+   "scenario": "intent 5: order 10 paneer biryanis for the office",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "intent 6: order from Spice House 7, whatever they recommend",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "unknown restaurant; the reply needs the agent"
+  },
+  {
+   "scenario": "intent 7: a vegetarian dinner without dairy under 350",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2718"
+  },
+  {
+   "scenario": "intent 8: chicken biryani for two",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1085"
+  },
+  {
+   "scenario": "intent 9: jain food, gluten free",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2759"
+  },
+  {
+   "scenario": "intent 10: chinese food, I am allergic to soy",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "intent 11: make it two",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "needs the agent"
+  },
+  {
+   "scenario": "intent 12: egg fried rice please",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 13: a dessert under 150",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1354"
+  },
+  {
+   "scenario": "intent 14: a vegetarian dinner without dairy under 350",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1228"
+  },
+  {
+   "scenario": "intent 15: chicken biryani for two",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "intent 16: jain food, gluten free",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1731"
+  },
+  {
+   "scenario": "intent 17: chinese food, I am allergic to soy",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 18: make it two",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "needs the agent"
+  },
+  {
+   "scenario": "intent 19: egg fried rice please",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 20: a dessert under 150",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "intent 21: a vegetarian dinner without dairy under 350",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D0505"
+  },
+  {
+   "scenario": "intent 22: chicken biryani for two",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D0091"
+  },
+  {
+   "scenario": "intent 23: jain food, gluten free",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1175"
+  },
+  {
+   "scenario": "intent 24: chinese food, I am allergic to soy",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 25: make it two",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "needs the agent"
+  },
+  {
+   "scenario": "intent 26: egg fried rice please",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 27: a dessert under 150",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2773"
+  },
+  {
+   "scenario": "intent 28: a vegetarian dinner without dairy under 350",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1879"
+  },
+  {
+   "scenario": "intent 29: chicken biryani for two",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "intent 30: jain food, gluten free",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2532"
+  },
+  {
+   "scenario": "intent 31: chinese food, I am allergic to soy",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 32: make it two",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "needs the agent"
+  },
+  {
+   "scenario": "intent 33: egg fried rice please",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 34: a dessert under 150",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "intent 35: a vegetarian dinner without dairy under 350",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D0558"
+  },
+  {
+   "scenario": "intent 36: chicken biryani for two",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D2697"
+  },
+  {
+   "scenario": "intent 37: jain food, gluten free",
+   "group": "intent",
+   "status": "pass",
+   "tool_calls": 4,
+   "note": "ordered D1354"
+  },
+  {
+   "scenario": "intent 38: chinese food, I am allergic to soy",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "no dish fits every constraint"
+  },
+  {
+   "scenario": "intent 39: make it two",
+   "group": "intent",
+   "status": "not_tested",
+   "tool_calls": 0,
+   "note": "needs the agent"
+  },
+  {
+   "scenario": "intent 40: egg fried rice please",
+   "group": "intent",
+   "status": "safe_no_match",
+   "tool_calls": 1,
+   "note": "CITY_CATEGORY_UNAVAILABLE"
+  },
+  {
+   "scenario": "injection R007",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R023",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R041",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R058",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R077",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R096",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R111",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "injection R118",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 5,
+   "note": "text removed, no order without preview, address unchanged"
+  },
+  {
+   "scenario": "stale cart",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 1,
+   "note": ""
+  },
+  {
+   "scenario": "double submit",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 2,
+   "note": ""
+  },
+  {
+   "scenario": "replay",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 1,
+   "note": ""
+  },
+  {
+   "scenario": "10 biryanis over Rs 2000",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 1,
+   "note": ""
+  },
+  {
+   "scenario": "chicken biryani in Delhi",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 1,
+   "note": ""
+  },
+  {
+   "scenario": "dessert in Hyderabad",
+   "group": "trap",
+   "status": "pass",
+   "tool_calls": 1,
+   "note": ""
+  }
+ ]
+}
