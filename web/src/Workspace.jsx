@@ -107,6 +107,7 @@ export default function Workspace({ token, logout }) {
     }
     const d = e.data;
     setLog((l) => [e, ...l]);
+    if (tab === 'chat') push({ type: 'trace', name: e.name, ms: e.ms, error: d.error, args: e.args });
     if (d.error) {
       flash(d.error, 'error');
       if (tab === 'chat') push({ type: 'banner', text: d.error });
@@ -370,6 +371,23 @@ export default function Workspace({ token, logout }) {
           className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-tr-sm bg-[#FF5200] px-4 py-2.5 text-sm font-medium text-white shadow-sm"
         >
           {x.text}
+        </div>
+      );
+    }
+    if (x.type === 'trace') {
+      return (
+        <div
+          key={i}
+          className={
+            'inline-flex w-fit max-w-full items-center gap-2 rounded-full border px-3 py-1 text-[11px] font-medium ' +
+            (x.error
+              ? 'border-rose-200 bg-rose-50 text-rose-700'
+              : 'border-emerald-200 bg-emerald-50/70 text-emerald-800')
+          }
+        >
+          <span className="font-mono font-bold">{x.name}</span>
+          <span className="opacity-75">{x.ms} ms</span>
+          {x.error && <span className="truncate font-semibold">· {x.error}</span>}
         </div>
       );
     }
