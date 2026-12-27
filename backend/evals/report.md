@@ -1,5 +1,5 @@
 Backend/MCP eval: scripted client, no LLM.
-Target: http://localhost:8000
+Target: http://127.0.0.1:8000
 
 | Metric | Result |
 |---|---|
@@ -11,5 +11,5 @@ Target: http://localhost:8000
 | Trap checks passed | 14 of 14 |
 | Constraint violations in placed orders | 0 |
 | Average tool calls per run | 2.79 |
-| Tool call latency P50 / P95 (ms) | 41 / 70 |
+| Tool call latency P50 / P95 (ms) | 48 / 89 |
 | LLM tokens and cost | 0 (no LLM in this eval) |
